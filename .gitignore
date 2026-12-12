@@ -1,0 +1,15 @@
+# Dokumen sesi (tidak diunggah ke GitHub)
+DOKUMENTASI_SESI.md
+
+# Konfigurasi sensitif / environment
+.env
+.env.local
+.env.*
+
+# Uploads (file nyata pengguna; tidak disimpan di repo)
+/uploads/*
+
+# File sistem OS & sementara
+.DS_Store
+Thumbs.db
+*.log
