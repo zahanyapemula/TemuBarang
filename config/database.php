@@ -10,10 +10,10 @@
  */
 declare(strict_types=1);
 
-define('DB_HOST', getenv('TEMUBARANG_DB_HOST') ?: '127.0.0.1');
-define('DB_PORT', getenv('TEMUBARANG_DB_PORT') ?: '3306');
-define('DB_NAME', getenv('TEMUBARANG_DB_NAME') ?: 'temubarang_db');
-define('DB_USER', getenv('TEMUBARANG_DB_USER') ?: 'root');
+define('DB_HOST', getenv('TEMUBARANG_DB_HOST') ?: '');
+define('DB_PORT', getenv('TEMUBARANG_DB_PORT') ?: '');
+define('DB_NAME', getenv('TEMUBARANG_DB_NAME') ?: '');
+define('DB_USER', getenv('TEMUBARANG_DB_USER') ?: '');
 define('DB_PASS', getenv('TEMUBARANG_DB_PASS') ?: '');
 
 /**
